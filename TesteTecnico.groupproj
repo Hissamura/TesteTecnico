@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{42E274E2-C0C6-4F88-A449-9270FDAA0D72}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Cliente\ClienteVCL.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Servidor\ServidorRest.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="ClienteVCL">
+        <MSBuild Projects="Cliente\ClienteVCL.dproj"/>
+    </Target>
+    <Target Name="ClienteVCL:Clean">
+        <MSBuild Projects="Cliente\ClienteVCL.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ClienteVCL:Make">
+        <MSBuild Projects="Cliente\ClienteVCL.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ServidorRest">
+        <MSBuild Projects="Servidor\ServidorRest.dproj"/>
+    </Target>
+    <Target Name="ServidorRest:Clean">
+        <MSBuild Projects="Servidor\ServidorRest.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ServidorRest:Make">
+        <MSBuild Projects="Servidor\ServidorRest.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="ClienteVCL;ServidorRest"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="ClienteVCL:Clean;ServidorRest:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="ClienteVCL:Make;ServidorRest:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

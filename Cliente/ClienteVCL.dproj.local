@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/03 12:21:06.000.653,=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 12:21:19.000.584,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Cliente.dproj</Transaction>
+    <Transaction>2026/01/03 12:22:24.000.070,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Cliente.dproj=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\ClienteVCL.dproj</Transaction>
+    <Transaction>2026/01/03 12:23:22.000.381,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uMenu.pas</Transaction>
+    <Transaction>2026/01/03 12:23:22.000.381,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uMenu.dfm</Transaction>
+    <Transaction>2026/01/03 12:24:43.000.704,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\ClienteVCL.dproj=C:\Documentos\Desbravador\TesteTecnico\Cliente\ClienteVCL.dproj</Transaction>
+    <Transaction>2026/01/03 13:20:46.000.635,=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 13:20:59.000.404,C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas=C:\Documentos\Desbravador\TesteTecnico\Cliente\Service\PessoaApiService.pas</Transaction>
+    <Transaction>2026/01/03 13:25:12.000.135,=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 13:25:42.000.854,C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.dfm=C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uPessoa.dfm</Transaction>
+    <Transaction>2026/01/03 13:25:42.000.854,C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas=C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uPessoa.pas</Transaction>
+    <Transaction>2026/01/03 19:39:01.000.284,=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 19:40:20.000.158,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.pas=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 19:40:20.000.158,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.dfm=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.dfm</Transaction>
+    <Transaction>2026/01/03 19:49:07.000.922,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.pas=</Transaction>
+    <Transaction>2026/01/03 20:00:22.000.723,=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 20:04:07.000.702,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.pas=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.pas</Transaction>
+    <Transaction>2026/01/03 20:04:07.000.702,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.dfm=C:\Documentos\Desbravador\TesteTecnico\Cliente\Unit1.dfm</Transaction>
+    <Transaction>2026/01/03 20:08:59.000.334,C:\Documentos\Desbravador\TesteTecnico\Cliente\Forms\uCarregando.pas=</Transaction>
+  </Transactions>
+</BorlandProject>

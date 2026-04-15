@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/03 12:24:54.000.423,C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\ProjectGroup1.groupproj=C:\Documentos\Desbravador\TesteTecnico\TesteTecnico.groupproj</Transaction>
+  </Transactions>
+	<Default.Personality>
+		<Projects ActiveProject="C:\Documentos\Desbravador\TesteTecnico\Cliente\ClienteVCL.dproj"/>
+	</Default.Personality>
+</BorlandProject>
